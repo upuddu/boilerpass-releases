@@ -2,48 +2,39 @@
 
 # 🔑 BoilerPass
 
-**Purdue access in one native app — VPN, SSH, files, and a remote desktop.**
+**Purdue access in one native app: VPN, SSH, files, and a remote desktop.**
 
-Everything is self-contained: the VPN client (`openconnect`) is bundled,
-so you install BoilerPass and there's **nothing else to set up**.
+The VPN client (`openconnect`) is bundled, so there's nothing else to install.
 
-[![Download latest](https://img.shields.io/github/v/release/upuddu/boilerpass-releases?include_prereleases&label=Download%20latest&color=CEB888&style=for-the-badge)](https://github.com/upuddu/boilerpass-releases/releases/latest)
+**[Download the latest release →](https://github.com/upuddu/boilerpass-releases/releases/latest)**
 
 </div>
 
 ---
 
-## ⬇️ Download
+## Download
 
-Open the **[latest release →](https://github.com/upuddu/boilerpass-releases/releases/latest)** and grab the one file for your system:
+Grab the file for your system from the [latest release](https://github.com/upuddu/boilerpass-releases/releases/latest):
 
-### 🍎 macOS &nbsp;·&nbsp; Intel *or* Apple Silicon (one universal build)
-**`BoilerPass_*_universal.dmg`** → open it, drag **BoilerPass** to Applications.
-
-### 🪟 Windows 10 / 11
-**`BoilerPass_*_x64-setup.exe`** → run it. *(Also works on Windows-on-ARM via emulation.)*
-
-### 🐧 Linux
-| Your distro | Download | Install |
-|---|---|---|
-| Debian / Ubuntu | **`*_amd64.deb`** · `*_arm64.deb` | `sudo dpkg -i <file>` |
-| Fedora / RHEL / SUSE | **`*.x86_64.rpm`** · `*.aarch64.rpm` | `sudo rpm -i <file>` |
-| Portable (arm64) | **`*_aarch64.AppImage`** | `chmod +x <file>`, then run |
+| Platform | File |
+|---|---|
+| macOS (Apple Silicon) | `*_aarch64.dmg` |
+| macOS (Intel) | `*_x64.dmg` |
+| Windows | `*_x64-setup.exe` (or `*_arm64-setup.exe`) |
+| Debian / Ubuntu | `*_amd64.deb` (or `*_arm64.deb`) |
+| Fedora / RHEL | `*.x86_64.rpm` (or `*.aarch64.rpm`) |
+| Other Linux | `*_amd64.AppImage` (or `*_aarch64.AppImage`) |
 
 > [!NOTE]
-> First launch is **unsigned**: on macOS right-click the app → **Open**; on Windows click
-> **More info → Run anyway**. This one-time step goes away once the app is code-signed.
-
----
+> First launch is unsigned: on macOS, right-click the app and choose **Open**; on Windows, click **More info → Run anyway**.
 
 ## What's inside
 
-- **VPN** — one click onto the Purdue network (Cisco AnyConnect, fully automated).
-- **SSH & files** — a built-in terminal and SFTP browser for the RCAC / ECN clusters.
-- **Remote desktop** — a graphical Linux desktop, streamed into the app.
-- **Microsoft verification codes** — generated for you, no phone juggling.
+- **VPN**: one-click connection to the Purdue network.
+- **SSH & files**: a built-in terminal and SFTP browser for RCAC / ECN clusters.
+- **Remote desktop**: a graphical Linux desktop, streamed into the app.
+- **Microsoft verification codes**: generated in-app, no phone needed.
 
 <div align="center">
-<sub>This repository hosts the public installers only — there's nothing to build here.
-The source lives in a separate private repository.</sub>
+<sub>This repository hosts the installers only. The source lives in a separate private repository.</sub>
 </div>
