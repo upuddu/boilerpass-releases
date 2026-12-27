@@ -1,40 +1,31 @@
-<div align="center">
+# BoilerPass
 
-# 🔑 BoilerPass
+Purdue VPN, SSH, file transfers, remote desktops, printing and verification codes in one desktop app.
 
-**Purdue access in one native app: VPN, SSH, files, and a remote desktop.**
+[Download BoilerPass](https://boilerpass.umbertopuddu.com/download) · [All releases](https://github.com/upuddu/boilerpass-releases/releases)
 
-The VPN client (`openconnect`) is bundled, so there's nothing else to install.
+## Choose your installer
 
-**[Download the latest release →](https://github.com/upuddu/boilerpass-releases/releases/latest)**
+| Platform | x64 | ARM64 |
+|---|---|---|
+| macOS | Intel `_x64.dmg` | Apple silicon `_aarch64.dmg` |
+| Windows | `_x64-setup.exe` | `_arm64-setup.exe` |
+| Debian / Ubuntu | `_amd64.deb` | `_arm64.deb` |
+| Fedora / RHEL | `.x86_64.rpm` | `.aarch64.rpm` |
+| Other supported Linux distributions | `_amd64.AppImage` | `_aarch64.AppImage` |
 
-</div>
+Windows MSI installers are also available. The VPN client is bundled. Linux requires WebKitGTK 4.1.
+macOS builds are signed and notarized. Windows installers have updater signatures but lack
+Authenticode signatures, so SmartScreen may show a warning. Verify the download source before opening.
 
----
+## First sign-in
 
-## Download
+Follow the in-app guide to open Microsoft Security info in your browser. You approve sign-in and
+confirm enrollment yourself. Keep a second approved sign-in method in case you lose your computer.
+BoilerPass stores saved credentials in the OS keychain. It does not back them up on a jump host.
 
-Grab the file for your system from the [latest release](https://github.com/upuddu/boilerpass-releases/releases/latest):
+The app prefers hybrid post-quantum key exchange for SSH and its own HTTPS requests when supported.
+Each connection negotiates separately. Older servers may use classical encryption. Your browser
+and the OpenConnect VPN tunnel use their own security settings.
 
-| Platform | File |
-|---|---|
-| macOS (Apple Silicon) | `*_aarch64.dmg` |
-| macOS (Intel) | `*_x64.dmg` |
-| Windows | `*_x64-setup.exe` (or `*_arm64-setup.exe`) |
-| Debian / Ubuntu | `*_amd64.deb` (or `*_arm64.deb`) |
-| Fedora / RHEL | `*.x86_64.rpm` (or `*.aarch64.rpm`) |
-| Other Linux | `*_amd64.AppImage` (or `*_aarch64.AppImage`) |
-
-> [!NOTE]
-> First launch is unsigned: on macOS, right-click the app and choose **Open**; on Windows, click **More info → Run anyway**.
-
-## What's inside
-
-- **VPN**: one-click connection to the Purdue network.
-- **SSH & files**: a built-in terminal and SFTP browser for RCAC / ECN clusters.
-- **Remote desktop**: a graphical Linux desktop, streamed into the app.
-- **Microsoft verification codes**: generated in-app, no phone needed.
-
-<div align="center">
-<sub>This repository hosts the installers only. The source lives in a separate private repository.</sub>
-</div>
+This independent project is unaffiliated with Purdue University. This repository distributes installers only.
