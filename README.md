@@ -14,7 +14,12 @@ Purdue VPN, SSH, file transfers, remote desktops, printing and verification code
 | Fedora / RHEL | `.x86_64.rpm` | `.aarch64.rpm` |
 | Other supported Linux distributions | `_amd64.AppImage` | `_aarch64.AppImage` |
 
-Windows MSI installers are also available. The VPN client is bundled. Linux requires WebKitGTK 4.1.
+Every installer includes the VPN client and helper. Your computer may ask for administrator approval.
+
+- On macOS, drag BoilerPass to Applications. Use macOS 14 or later on Intel and 15 or later on Apple silicon for full VPN support.
+- On Windows, choose Setup or the MSI package. Both include the offline WebView2 installer and install it automatically if needed.
+- On Linux, open the DEB or RPM in your software center to install its system dependencies automatically. This may require internet access. The portable AppImage includes GTK and WebKitGTK. Use a desktop with systemd and enable execution in the file properties.
+
 macOS builds are signed and notarized. Windows installers have updater signatures but lack
 Authenticode signatures, so SmartScreen may show a warning. Verify the download source before opening.
 
@@ -22,7 +27,8 @@ Authenticode signatures, so SmartScreen may show a warning. Verify the download 
 
 Follow the in-app guide to open Microsoft Security info in your browser. You approve sign-in and
 confirm enrollment yourself. Keep a second approved sign-in method in case you lose your computer.
-BoilerPass stores saved credentials in the OS keychain. It does not back them up on a jump host.
+BoilerPass keeps saved credentials in the system keychain. If it’s unavailable, they last only until
+you quit. BoilerPass keeps credentials off the jump host.
 
 The app prefers hybrid post-quantum key exchange for SSH and its own HTTPS requests when supported.
 Each connection negotiates separately. Older servers may use classical encryption. Your browser
