@@ -18,7 +18,8 @@ Every installer includes the VPN client and helper. Your computer may ask for ad
 
 - On macOS, drag BoilerPass to Applications. Use macOS 14 or later on Intel and 15 or later on Apple silicon for full VPN support.
 - On Windows, choose Setup or the MSI package. Both include the offline WebView2 installer and install it automatically if needed.
-- On Linux, open the DEB or RPM in your software center to install its system dependencies automatically. This may require internet access. The portable AppImage includes GTK and WebKitGTK. Use a desktop with systemd and enable execution in the file properties.
+- On Linux, VPN requires systemd and the `ip` command (iproute2). Open the DEB or RPM in your software center to install dependencies automatically. This may require internet access.
+- The portable Linux AppImage includes GTK and WebKitGTK. Allow it to run as a program in its file properties. Installing or updating the VPN helper uses your desktop’s administrator prompt (polkit and `pkexec`). If that prompt or the `ip` command is missing, choose DEB or RPM.
 
 macOS builds are signed and notarized. Windows installers have updater signatures but lack
 Authenticode signatures, so SmartScreen may show a warning. Verify the download source before opening.
